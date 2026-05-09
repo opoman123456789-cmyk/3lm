@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عرض ملف SVG</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background-color: #f4f4f4;
+            font-family: sans-serif;
+        }
+        .container {
+            text-align: center;
+            width: 90%;
+            max-width: 800px; /* يمكنك تكبير أو تصغير الحجم الأقصى من هنا */
+        }
+        img {
+            width: 100%; /* تجعل الصورة تأخذ عرض الحاوية بالكامل */
+            height: auto; /* تحافظ على تناسق الأبعاد */
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>معاينة الصورة</h1>
+        <!-- تأكد أن اسم الملف مطابق تماماً لما هو مرفوع على جيت هاب -->
+        <img src="نص فقرتك.svg" alt="صورة SVG بجودة كاملة">
+    </div>
+
+</body>
+</html>
